@@ -1,0 +1,4 @@
+Copy ONE or BOTH of these into this folder (sub-folders are fine):
+1) ULB credit card data: creditcard.csv  or  creditcard_csv.zip
+2) Elliptic Bitcoin data: elliptic_txs_features.csv, elliptic_txs_classes.csv, elliptic_txs_edgelist.csv
+   https://www.kaggle.com/datasets/ellipticco/elliptic-data-set  (download, then unzip here)

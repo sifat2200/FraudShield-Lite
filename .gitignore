@@ -1,0 +1,7 @@
+# large or generated files
+data/*
+!data/PUT_DATA_HERE.txt
+outputs/
+__pycache__/
+*.pyc
+.github/modernize/

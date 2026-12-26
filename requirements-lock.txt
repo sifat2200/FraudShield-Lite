@@ -1,0 +1,8 @@
+# exact versions used for the reported results (Python 3.14.7)
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+lightgbm==4.7.0
+matplotlib==3.11.1
+imbalanced-learn==0.14.2
