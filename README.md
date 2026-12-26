@@ -171,3 +171,8 @@ At most 5,000 transactions (or the first 30 MB) are scored per file.
 - [Project plan](docs/project_plan.md), [data card](docs/data_card.md), [model card](docs/model_card.md)
 - M. Weber et al., *Anti-Money Laundering in Bitcoin: Experimenting with Graph Convolutional Networks for Financial
   Forensics*, 2019. [arXiv:1908.02591](https://arxiv.org/abs/1908.02591)
+
+## License
+
+The code is released under the [MIT License](LICENSE). The Elliptic dataset is not included in this repository
+and has its own terms.
