@@ -496,7 +496,8 @@ function researchCards(d) {
   const add = (title, sub, heads, rows) => {
     card(title, sub).append(table(heads, rows));
   };
-  const label = x => [x.augmentation, x.classifier].join(" + ").replace("none + ", "").replaceAll("_", " ");
+  const NAMES = { smote: "SMOTE", class_weight: "Class weights", lightgbm: "LightGBM", random_forest: "Random forest" };
+  const label = x => [x.augmentation, x.classifier].filter(k => k !== "none").map(k => NAMES[k] || k.replaceAll("_", " ")).join(" + ");
   if (r && r.final) add("Final model, chosen on validation", `Test steps, means of 5 seeds. The page itself averages the 5 scores first, so its figures differ a little. Always guessing “licit” already gives ${(100 * (1 - d.prevalence)).toFixed(1)}% accuracy.`,
     ["Model", "Train PR-AUC", "Validation PR-AUC", "Test PR-AUC", "Recall", "Precision", "Accuracy"],
     r.final.map(x => [label(x), fmt(x.train_pr_auc), fmt(x.val_pr_auc), `${fmt(x.test_pr_auc)} ± ${fmt(x.pr_auc_std)}`, fmt(x.recall), fmt(x.precision), fmt(x.accuracy)]));
@@ -572,7 +573,7 @@ const TEXT = {
     formatTitle: "What must the file contain?",
     format: [["Each line", "one transaction"], ["1st column (optional)", "transaction ID"], ["2nd column (optional)", "time step, 1 to 49. If you give it, give the ID too."], ["The other 165 columns", "f1 to f165: the Elliptic values, in the same order"]],
     busy: "Checking…",
-    summary: (all, bad, mid) => `Checked ${all} transactions. ${bad} look suspicious${mid === "0" ? "" : `; ${mid} more are worth a look if time allows`}.`,
+    summary: (all, bad, mid) => `Checked ${all} transactions. ${bad} look suspicious${mid === "0" ? "" : `; ${mid} more ${mid === "1" ? "is" : "are"} worth a look if time allows`}.`,
     heads: ["ID", "Time step", "Suspicion score (of 100)", "Result"], flagged: "⚠ Check this", maybe: "Check if time allows", clean: "Nothing found",
     top: n => `Showing the ${n} highest scores. Download the results to see all.`,
     save: "⬇ Download all results (CSV)",
