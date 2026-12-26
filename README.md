@@ -69,17 +69,7 @@ nearly everything afterwards.
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["Elliptic data<br>203,769 transactions"] --> B["Time split<br>train 1-29, validation 30-34, test 35-49"]
-    B --> C["Features<br>165 original + label-free relational and anomaly"]
-    C --> D["Models<br>classifiers x imbalance methods, GCN"]
-    D --> E["Selection<br>on validation only"]
-    E --> F["Test<br>5 seeds, bootstrap intervals"]
-    B --> G["Walk-forward retraining<br>with label delay"]
-    F --> H["Dashboard"]
-    G --> H
-```
+![Pipeline: data, time split, features, models, selection on validation, test, retraining and dashboard](docs/images/pipeline.svg)
 
 ## Quick start
 

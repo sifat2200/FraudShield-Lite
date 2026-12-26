@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 404" width="1040" height="404" role="img" aria-label="Project pipeline" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#5b6b8c"/></marker></defs>
+<rect width="1040" height="404" rx="14" fill="#f4f6fd"/>
+<path d="M240 64H276" fill="none" stroke="#5b6b8c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M500 64H536" fill="none" stroke="#5b6b8c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M760 64H796" fill="none" stroke="#5b6b8c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M910 108V154" fill="none" stroke="#5b6b8c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M800 202H764" fill="none" stroke="#5b6b8c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M390 108V154" fill="none" stroke="#5b6b8c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M390 246V271H470V292" fill="none" stroke="#5b6b8c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M650 246V271H570V292" fill="none" stroke="#5b6b8c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="20" width="220" height="88" rx="10" fill="#ffffff" stroke="#c9d3ea" stroke-width="1.5"/>
+<text x="130.0" y="56" text-anchor="middle" font-size="18" font-weight="700" fill="#0f1f45">Data</text>
+<text x="130.0" y="81" text-anchor="middle" font-size="14" fill="#52607f">203,769 transactions</text>
+<rect x="280" y="20" width="220" height="88" rx="10" fill="#ffffff" stroke="#c9d3ea" stroke-width="1.5"/>
+<text x="390.0" y="48" text-anchor="middle" font-size="18" font-weight="700" fill="#0f1f45">Time split</text>
+<text x="390.0" y="73" text-anchor="middle" font-size="14" fill="#52607f">train 1-29, validation 30-34,</text>
+<text x="390.0" y="92" text-anchor="middle" font-size="14" fill="#52607f">test 35-49</text>
+<rect x="540" y="20" width="220" height="88" rx="10" fill="#ffffff" stroke="#c9d3ea" stroke-width="1.5"/>
+<text x="650.0" y="48" text-anchor="middle" font-size="18" font-weight="700" fill="#0f1f45">Features</text>
+<text x="650.0" y="73" text-anchor="middle" font-size="14" fill="#52607f">165 original, plus relational</text>
+<text x="650.0" y="92" text-anchor="middle" font-size="14" fill="#52607f">and anomaly (label-free)</text>
+<rect x="800" y="20" width="220" height="88" rx="10" fill="#ffffff" stroke="#c9d3ea" stroke-width="1.5"/>
+<text x="910.0" y="48" text-anchor="middle" font-size="18" font-weight="700" fill="#0f1f45">Models</text>
+<text x="910.0" y="73" text-anchor="middle" font-size="14" fill="#52607f">classifiers x imbalance</text>
+<text x="910.0" y="92" text-anchor="middle" font-size="14" fill="#52607f">methods, graph network</text>
+<rect x="800" y="158" width="220" height="88" rx="10" fill="#ffffff" stroke="#c9d3ea" stroke-width="1.5"/>
+<text x="910.0" y="194" text-anchor="middle" font-size="18" font-weight="700" fill="#0f1f45">Selection</text>
+<text x="910.0" y="219" text-anchor="middle" font-size="14" fill="#52607f">on validation only</text>
+<rect x="540" y="158" width="220" height="88" rx="10" fill="#ffffff" stroke="#c9d3ea" stroke-width="1.5"/>
+<text x="650.0" y="194" text-anchor="middle" font-size="18" font-weight="700" fill="#0f1f45">Test</text>
+<text x="650.0" y="219" text-anchor="middle" font-size="14" fill="#52607f">5 seeds, bootstrap intervals</text>
+<rect x="280" y="158" width="220" height="88" rx="10" fill="#ffffff" stroke="#c9d3ea" stroke-width="1.5"/>
+<text x="390.0" y="186" text-anchor="middle" font-size="18" font-weight="700" fill="#0f1f45">Retraining</text>
+<text x="390.0" y="211" text-anchor="middle" font-size="14" fill="#52607f">walk-forward, with</text>
+<text x="390.0" y="230" text-anchor="middle" font-size="14" fill="#52607f">label delay</text>
+<rect x="410" y="296" width="220" height="88" rx="10" fill="#14275a" stroke="#14275a" stroke-width="1.5"/>
+<text x="520.0" y="332" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">Dashboard</text>
+<text x="520.0" y="357" text-anchor="middle" font-size="14" fill="#c7d4f5">results and scoring page</text>
+</svg>
